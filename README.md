@@ -1,16 +1,37 @@
-# React + Vite
+# 🚀 ProdFleet - Advanced Product Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ProdFleet is a full-stack product management dashboard built with React, Vite, and Firebase. It features real-time inventory monitoring, secure user authentication, and a responsive, modern UI powered by Tailwind CSS.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+1. **🔐 Secure Authentication**
+    - Firebase Auth Integration: Secure Signup and Login flow.
 
-## React Compiler
+    - Protected Routes: Automated redirection; unauthorized users cannot access the dashboard.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+    - Firestore Integration: User metadata (Full Name, Phone) stored securely in Cloud Firestore.
 
-## Expanding the ESLint configuration
+    - Custom Validation: Real-time checks for 11-digit phone numbers and email formats.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+2. **📊 Product Dashboard**
+    - Real-time Data: Fetches product listings from external APIs.
+
+    - Dynamic Search: Filter products by name or category instantly.
+
+    - Responsive Layout: Fully optimized for Desktop, Tablet, and Mobile.
+
+## 🛠️ Tech Stack
+
+**Frontend:**  React.js (Vite)
+
+**Styling:** Tailwind CSS
+
+**Backend/BaaS:** Firebase (Auth & Firestore)
+
+**Routing:** React Router Dom v6
+
+**Icons/Images:** Dynamic API-driven assets
+
+## 📄 License
+This project is open-source and available under the MIT License.
+
